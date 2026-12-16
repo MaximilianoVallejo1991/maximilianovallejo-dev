@@ -104,6 +104,14 @@ export const es: PortfolioContent = {
 
   projects: [
     {
+      slug: "emme-software",
+      title: "Emme Software",
+      description:
+        "Sitio bilingüe de Emme Software, fábrica de software a medida en Tucumán que cofundé: servicios, productos propios y contacto.",
+      techTags: ["Next.js", "React 19", "TypeScript", "Tailwind CSS"],
+      ...PROJECT_ASSETS.emmeSoftware,
+    },
+    {
       slug: "stock-control",
       title: "Stock Control",
       description:

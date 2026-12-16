@@ -155,16 +155,21 @@ export const IMAGE_URLS = {
 /** Per-project screenshot/live/repo URLs — identical in both locales
     (a live demo or a GitHub repo has no language). Keyed by slug. */
 export const PROJECT_ASSETS = {
+  emmeSoftware: {
+    screenshot:
+      "https://res.cloudinary.com/dc3kybsmr/image/upload/c_crop,g_north_west,h_891,w_1584/c_fill,g_north,h_450,w_800/f_auto/q_auto/projects/emme-software.png",
+    liveUrl: "https://emmesoft.com.ar",
+  },
   stockControl: {
     screenshot:
       "https://res.cloudinary.com/dc3kybsmr/image/upload/c_fill,g_north,h_450,w_800/f_auto/q_auto/projects/stock-control.png",
-    liveUrl: "https://stockdetienda.vercel.app",
+    liveUrl: "https://stockdetienda.emmesoft.com.ar",
     repoUrl: "https://github.com/MaximilianoVallejo1991/stock-controll-main",
   },
   elianapp: {
     screenshot:
       "https://res.cloudinary.com/dc3kybsmr/image/upload/c_fill,g_north,h_450,w_800/f_auto/q_auto/projects/elianapp.png",
-    liveUrl: "https://elianapp.vercel.app",
+    liveUrl: "https://elianapp.emmesoft.com.ar",
     repoUrl: "https://github.com/MaximilianoVallejo1991/ElianApp",
   },
   countdownChristmas: {

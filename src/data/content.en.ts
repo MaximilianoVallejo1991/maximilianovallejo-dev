@@ -104,6 +104,14 @@ export const en: PortfolioContent = {
 
   projects: [
     {
+      slug: "emme-software",
+      title: "Emme Software",
+      description:
+        "Bilingual website for Emme Software, a custom software shop in Tucumán that I co-founded: services, in-house products, and contact.",
+      techTags: ["Next.js", "React 19", "TypeScript", "Tailwind CSS"],
+      ...PROJECT_ASSETS.emmeSoftware,
+    },
+    {
       slug: "stock-control",
       title: "Stock Control",
       description:
